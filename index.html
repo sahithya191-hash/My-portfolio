@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+  
+ * {
+  box-sizing: border-box;
+}
+
+
+body {
+  background-color: #0b0f19;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+  background: #0b0f19;
+}
+
+.hero {
+  padding: 100px 0;
+}
+
+.about-img img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #2563eb;
+}
+
+.box {
+  background: #111827;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.project {
+  background: #111827;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+}
+
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+.section-title {
+  margin-bottom: 20px;
+  color:#38bdf8;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+  
+.col-md-6 h2{
+  margin-bottom: 20px;
+  color:#38bdf8;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+ 
+}
+.resume-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.resume-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #eeefef;
+  color: rgb(8, 8, 8);
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+  padding: 10px 20px;
+  border-radius: 8px;
+  
+}
+
+.resume-btn:hover {
+  background: #89a0e4;
+}
+#contact {
+  padding: 60px 20px;
+  color: #fff;
+}
+
+.contact-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #38bdf8;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.contact-container {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 250px;
+  background: #111827;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 250px;
+  background: #111827;
+  padding: 25px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  background: #1f2937;
+  color: white;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+.contact-form button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #f4f4f6;
+  color: rgb(9, 9, 9);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #819ce4;
+}
+@media (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .about-container {
+    flex-direction: column;
+  }
+
+  .contact-container {
+    flex-direction: column;
+  }
+
+  .resume-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand text-white" href="#">Sahithya Goli</a>
+
+    <button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#menu">☰</button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link text-white" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+ 
+   <div class="container">
+   <div class="row hero align-items-center">
+   <div class="about-img">
+    <img src="por.jpeg" alt="Sahithya">
+  </div>
+  <div class="col-md-7">
+    <h1>Hi, I'm Sahithya 👋</h1>
+    <p>Cyber Security Student | Frontend Developer</p>
+    <p>Interested in secure web development.</p>
+  </div>
+  </div>
+<section id="projects">
+<h3 class="section-title">Selected Projects</h3>
+
+<div class="row g-3">
+
+  <div class="col-md-4">
+    <a href="https://sahithya191-hash.github.io/RJS-website/" target="_blank">
+      <div class="project">
+        <h5>RJS Shopping Website</h5>
+        <p>Responsive e-commerce website built using website using HTML, CSS.</p>
+        <small>Open live site →</small>
+      </div>
+    </a>
+  </div>
+
+  <div class="col-md-4">
+    <a href="https://sahithya191-hash.github.io/RJS-website-Bootstrap-version-/" target="_blank">
+      <div class="project">
+        <h5>RJS Shopping Website</h5>
+        <p> Responsive e-commerce website built using HTML and Bootstrap.</p>
+        <small>Open live site →</small>
+      </div>
+    </a>
+  </div>
+
+  
+</div>
+</section>
+
+
+<section id="about" class="mt-5">
+  
+<div class="row">
+
+  <div class="col-md-6">
+    <h2>About Me</h2>
+    <div class="box">
+  
+      <p>
+        I am a second-year B.Tech Cyber Security student at Marwadi University.
+        I am passionate about web development and building responsive websites.
+      </p>
+         <a href="sahithya_goli_resume.pdf" target="_blank" class="resume-btn">View Resume</a>
+         <a href="Sahithya_goli_resume.pdf" download class="resume-btn">Download Resume</a>
+    </div>
+  </div>
+
+  <div class="col-md-6">
+   <h2>Skills</h2>
+    <div class="box">
+      
+      <p>HTML, CSS, Bootstrap</p>
+      <p>JavaScript (Learning)</p>
+      <p>Git & GitHub</p>
+    </div>
+  </div>
+
+</div>
+</section>
+
+  <section id="contact">
+  <h2 class="contact-title">Get in Touch</h2>
+
+  <div class="contact-container">
+
+    <!-- Left Side (Info) -->
+    <div class="contact-info">
+      <p>If you want to collaborate or have any queries, feel free to contact me.</p>
+
+      <p><strong>Email:</strong> sahithyagoli.dev@gmail.com</p>
+      <p><strong>Location:</strong> India</p>
+    </div>
+
+    <!-- Right Side (Form) -->
+    <form action="https://formsubmit.co/sahithyagoli.dev@gmail.com" method="POST" class="contact-form">
+
+       
+       
+      <input type="text" name="name" placeholder="Your Name" required>
+      
+      <input type="email" name="email" placeholder="Your Email" required>
+
+      <textarea name="message" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+  </div>
+</section>
+  </div>
+</section>
+   
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+<footer class="text-center pb-3">
+  <small>© 2026 Sahithya | All Rights Reserved</small>
+</footer>
+</html>
